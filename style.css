@@ -8,12 +8,12 @@ body {
 
 }
 
-button {
+#btn {
     height: 30px;
     width: 100px;
     
 }
 
-img {
+#image {
     height: 300px;
 }
